@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Glass HUD</title>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hud" aria-live="polite">
+        <header>
+          <span class="label">ASSISTANT HUD</span>
+          <span id="status" class="status">STARTING</span>
+        </header>
+        <pre id="message">Waiting for the local brain stub…</pre>
+        <footer>
+          <span id="timestamp">—</span>
+          <span>LOCAL DEMO</span>
+        </footer>
+      </section>
+      <p id="detail" class="detail">
+        Start the stub with <code>npm run stub</code>.
+      </p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
