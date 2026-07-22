@@ -45,6 +45,25 @@ body {
   letter-spacing: 0.12em;
 }
 
+#refresh {
+  border: 1px solid rgba(125, 255, 194, 0.48);
+  border-radius: 0.35rem;
+  padding: 0.25rem 0.45rem;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  font-size: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+}
+
+#refresh:hover,
+#refresh:focus-visible {
+  color: #060b0a;
+  background: #7dffc2;
+  outline: none;
+}
+
 .hud header { border-bottom: 1px solid rgba(125, 255, 194, 0.18); }
 .hud footer { border-top: 1px solid rgba(125, 255, 194, 0.18); }
 
